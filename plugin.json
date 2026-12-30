@@ -1,0 +1,12 @@
+{
+  "name": "academic-writing",
+  "displayName": "Academic Writing — Nature & Flagship Short Pieces",
+  "version": "1.0.0",
+  "repository": "https://github.com/ChenglinChris/academic-writing-plugin",
+  "description": "Personal academic writing suite for drafting, structurally upgrading, and polishing Nature/Science flagship-journal Correspondence, Comment, and Policy Forum manuscripts, including conceptual Figure 1 design and Overleaf Track Changes workflows.",
+  "suggestedPrompts": [
+    "Audit and upgrade this Nature Machine Intelligence Comment/Correspondence draft against recent flagship-journal benchmarks",
+    "Simplify jargon, eliminate cross-paragraph overlap, and sharpen the title and closing argument of my short manuscript",
+    "Redesign Table 1 into a 3-second minimalist conceptual Figure 1 and draft a clean diagram prompt"
+  ]
+}
